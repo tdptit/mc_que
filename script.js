@@ -78,13 +78,19 @@
     const img = new Image();
     img.src = DATA.profile.portraitUrl;
     img.alt = DATA.profile.fullName;
+    img.fetchPriority = 'high';
+    img.decoding = 'async';
     if (DATA.profile.portraitFocus) {
       img.style.objectPosition = DATA.profile.portraitFocus;
     }
     portrait.append(img);
     portrait.style.cursor = 'pointer';
     portrait.onclick = () => {
-      openLightbox(DATA.profile.name, DATA.gallery || [{ src: DATA.profile.portraitUrl, label: DATA.profile.portraitCaption }], 0);
+      openLightbox(
+        DATA.profile.name,
+        DATA.gallery || [{ src: DATA.profile.portraitUrl, fullSrc: DATA.profile.portraitFullUrl, label: DATA.profile.portraitCaption }],
+        0
+      );
     };
   } else {
     portrait.innerHTML = `
@@ -122,8 +128,9 @@
     if (current.src) {
       stage.innerHTML = '';
       const img = new Image();
-      img.src = current.src;
+      img.src = current.fullSrc || current.src;
       img.alt = `${lbTitle} — ${current.label || ''}`;
+      img.decoding = 'async';
       stage.append(img);
     } else {
       stage.innerHTML = `${ICONS.image}<strong>${current.label || ''}</strong>`;
@@ -185,7 +192,7 @@
     const photoCard = el('figure', 'bento-card bento-photo reveal');
     const focusStyle = DATA.about.portrait.focus ? `style="object-position:${DATA.about.portrait.focus}"` : '';
     photoCard.innerHTML = `
-      <img src="${DATA.about.portrait.src}" alt="${DATA.about.portrait.caption || DATA.profile.name}" loading="lazy" ${focusStyle} />
+      <img src="${DATA.about.portrait.src}" alt="${DATA.about.portrait.caption || DATA.profile.name}" loading="lazy" decoding="async" ${focusStyle} />
       <figcaption>${DATA.about.portrait.caption || ''}</figcaption>
     `;
     photoCard.onclick = () => openLightbox('Tác phong sân khấu', [DATA.about.portrait], 0);
@@ -218,6 +225,26 @@
   const filters = $('event-filters');
   const caseList = $('case-list');
 
+  const hydrateVideo = (vid) => {
+    if (!vid.dataset.src) return;
+    vid.preload = 'metadata';
+    vid.src = vid.dataset.src;
+    vid.removeAttribute('data-src');
+  };
+
+  const videoObserver = 'IntersectionObserver' in window
+    ? new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            hydrateVideo(entry.target);
+            videoObserver.unobserve(entry.target);
+          });
+        },
+        { rootMargin: '240px 0px' }
+      )
+    : null;
+
   function mountPlayer(stageEl, clip, autoPlay) {
     stageEl.innerHTML = '';
     if (clip.youtubeId) {
@@ -233,11 +260,18 @@
       const vid = document.createElement('video');
       vid.controls = true;
       vid.playsInline = true;
-      vid.preload = 'metadata';
-      vid.src = `${clip.src}#t=0.5`;
-      stageEl.append(vid);
-      if (autoPlay) {
-        vid.play().catch(() => {});
+      if (clip.poster) vid.poster = clip.poster;
+      const targetSrc = clip.poster ? clip.src : `${clip.src}#t=0.5`;
+      if (autoPlay || !videoObserver) {
+        vid.preload = 'metadata';
+        vid.src = targetSrc;
+        stageEl.append(vid);
+        if (autoPlay) vid.play().catch(() => {});
+      } else {
+        vid.preload = 'none';
+        vid.dataset.src = targetSrc;
+        stageEl.append(vid);
+        videoObserver.observe(vid);
       }
     }
   }
@@ -249,7 +283,7 @@
     btn.setAttribute('aria-label', `Phóng to: ${p.label || title}`);
     const focusAttr = p.focus ? `style="object-position:${p.focus}"` : '';
     btn.innerHTML = `
-      <img src="${p.src}" alt="${title} — ${p.label || ''}" loading="lazy" ${focusAttr} />
+      <img src="${p.src}" alt="${title} — ${p.label || ''}" loading="lazy" decoding="async" ${focusAttr} />
       <span class="shot-zoom" aria-hidden="true">${ICONS.expand}</span>
     `;
     btn.onclick = () => openLightbox(title, photos, pIdx);

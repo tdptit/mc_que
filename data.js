@@ -2,8 +2,10 @@
  * ============================================================
  * TẬP TIN DỮ LIỆU TRUNG TÂM — CHỈ CẦN CHỈNH SỬA TẠI ĐÂY
  * ============================================================
- * Toàn bộ 8 ảnh (public/imgs) và 4 video (public/vds) đã được
- * gộp trực tiếp vào từng chương trình tương ứng — không lặp lại.
+ * Toàn bộ 8 ảnh (public/imgs/opt) và 4 video (public/vds) đã được
+ * tối ưu WebP (-sm cho thẻ trang, -lg khi mở Lightbox) và gộp
+ * trực tiếp vào từng chương trình tương ứng — không lặp lại.
+ * Lưu ý: `fullSrc` là tùy chọn; khi thêm ảnh mới chỉ cần điền `src`.
  */
 
 window.MC_DATA = {
@@ -16,7 +18,8 @@ window.MC_DATA = {
     location: 'Hà Nội & các tỉnh lân cận',
     intro:
       'Xin chào quý đối tác và anh/chị tổ chức sự kiện! Tôi là Nguyệt Quế — người dẫn chương trình trẻ đầy nhiệt huyết. Từ các buổi lễ trang trọng tại học viện, tọa đàm sinh viên đến đêm tiệc Year End Party doanh nghiệp sôi động, tôi luôn đặt sự chỉnh chu trong từng lời dẫn và năng lượng kết nối tích cực lên hàng đầu.',
-    portraitUrl: 'public/imgs/img1.jpg',
+    portraitUrl: 'public/imgs/opt/img1-sm.webp',
+    portraitFullUrl: 'public/imgs/opt/img1-lg.webp',
     portraitFocus: 'center 18%',
     portraitCaption: 'MC Nguyệt Quế trên sân khấu Year End Party',
   },
@@ -46,7 +49,8 @@ window.MC_DATA = {
       'Thế mạnh của tôi là khả năng biến hóa phong thái phù hợp với tính chất chương trình: đĩnh đạc, chuẩn mực trong các buổi lễ – hội nghị chính luận; gần gũi, ham học hỏi khi điều phối workshop; và rạng rỡ, giàu năng lượng trong các đêm tiệc Gala, Year End Party.',
     ],
     portrait: {
-      src: 'public/imgs/img2.jpg',
+      src: 'public/imgs/opt/img2-sm.webp',
+      fullSrc: 'public/imgs/opt/img2-lg.webp',
       focus: 'center 20%',
       caption: 'Phong thái tự tin, chỉn chu trong từng chương trình',
     },
@@ -99,6 +103,7 @@ window.MC_DATA = {
           duration: '02:16',
           aspect: '16:9',
           src: 'public/vds/2aOboRNAToojA6B8WkEjpzBWTkRNvEEoF9TfCo7s.mp4',
+          poster: 'public/imgs/opt/vid-yep-open.webp',
           youtubeId: '',
         },
         {
@@ -106,17 +111,20 @@ window.MC_DATA = {
           duration: '01:15',
           aspect: '16:9',
           src: 'public/vds/2aOboRNAUL3k3lfCf69lEZCfze6lPf9GkGtn3Y5g.mp4',
+          poster: 'public/imgs/opt/vid-yep-toast.webp',
           youtubeId: '',
         },
       ],
       photos: [
         {
-          src: 'public/imgs/img3.jpg',
+          src: 'public/imgs/opt/img3-sm.webp',
+          fullSrc: 'public/imgs/opt/img3-lg.webp',
           focus: 'center 25%',
           label: 'Dẫn dắt trên sân khấu chính Year End Party',
         },
         {
-          src: 'public/imgs/img1.jpg',
+          src: 'public/imgs/opt/img1-sm.webp',
+          fullSrc: 'public/imgs/opt/img1-lg.webp',
           focus: 'center 18%',
           label: 'Rạng rỡ kết nối cùng khách mời doanh nghiệp',
         },
@@ -138,17 +146,20 @@ window.MC_DATA = {
           duration: '02:01',
           aspect: '16:9',
           src: 'public/vds/2aOboRNB2rOh6mUVRIup943OWUyziOeYaIITIR4S.mp4',
+          poster: 'public/imgs/opt/vid-luckydraw.webp',
           youtubeId: '',
         },
       ],
       photos: [
         {
-          src: 'public/imgs/img4.jpg',
+          src: 'public/imgs/opt/img4-sm.webp',
+          fullSrc: 'public/imgs/opt/img4-lg.webp',
           focus: 'center 20%',
           label: 'Rà soát kịch bản trước giờ lên sân khấu',
         },
         {
-          src: 'public/imgs/img2.jpg',
+          src: 'public/imgs/opt/img2-sm.webp',
+          fullSrc: 'public/imgs/opt/img2-lg.webp',
           focus: 'center 22%',
           label: 'Phong thái dạ hội sang trọng tại sự kiện',
         },
@@ -167,17 +178,20 @@ window.MC_DATA = {
       videos: [],
       photos: [
         {
-          src: 'public/imgs/img7.jpg',
+          src: 'public/imgs/opt/img7-sm.webp',
+          fullSrc: 'public/imgs/opt/img7-lg.webp',
           focus: 'center 35%',
           label: 'Khuấy động phần đặt câu hỏi giao lưu cùng sinh viên',
         },
         {
-          src: 'public/imgs/img5.jpg',
+          src: 'public/imgs/opt/img5-sm.webp',
+          fullSrc: 'public/imgs/opt/img5-lg.webp',
           focus: 'center 22%',
           label: 'Trò chuyện và điều phối chia sẻ cùng diễn giả',
         },
         {
-          src: 'public/imgs/img6.jpg',
+          src: 'public/imgs/opt/img6-sm.webp',
+          fullSrc: 'public/imgs/opt/img6-lg.webp',
           focus: 'center 20%',
           label: 'Hình ảnh hậu trường chuẩn bị thẻ dẫn chương trình',
         },
@@ -199,12 +213,14 @@ window.MC_DATA = {
           duration: '02:47',
           aspect: '9:16',
           src: 'public/vds/2aOboRNAUZei8rcpPS5yTaWHLbmlEcGdCcYEyi8W.mp4',
+          poster: 'public/imgs/opt/vid-doan.webp',
           youtubeId: '',
         },
       ],
       photos: [
         {
-          src: 'public/imgs/img8.jpg',
+          src: 'public/imgs/opt/img8-sm.webp',
+          fullSrc: 'public/imgs/opt/img8-lg.webp',
           focus: 'center 38%',
           label: 'Sân khấu Lễ Bế giảng và Trao bằng tốt nghiệp năm 2026 — Học viện Phụ nữ Việt Nam',
         },
@@ -214,14 +230,14 @@ window.MC_DATA = {
 
   // Danh sách toàn bộ ảnh phục vụ Lightbox khi nhấn vào ảnh chân dung Hero
   gallery: [
-    { src: 'public/imgs/img1.jpg', focus: 'center 18%', label: 'Sân khấu Year End Party — Đầm dạ hội ánh bạc' },
-    { src: 'public/imgs/img3.jpg', focus: 'center 25%', label: 'Khoảnh khắc dẫn chương trình Year End Party' },
-    { src: 'public/imgs/img2.jpg', focus: 'center 22%', label: 'Chân dung dạ hội đầm đỏ sang trọng' },
-    { src: 'public/imgs/img4.jpg', focus: 'center 20%', label: 'Chuẩn bị kịch bản tại bàn tiệc sự kiện' },
-    { src: 'public/imgs/img7.jpg', focus: 'center 35%', label: 'Giao lưu cùng sinh viên tại Tọa đàm AI' },
-    { src: 'public/imgs/img5.jpg', focus: 'center 22%', label: 'Điều phối phần chia sẻ cùng diễn giả khách mời' },
-    { src: 'public/imgs/img8.jpg', focus: 'center 38%', label: 'Lễ Bế giảng & Trao bằng tốt nghiệp 2026 — Học viện Phụ nữ Việt Nam' },
-    { src: 'public/imgs/img6.jpg', focus: 'center 20%', label: 'Chân dung MC cùng thẻ dẫn WISE' },
+    { src: 'public/imgs/opt/img1-sm.webp', fullSrc: 'public/imgs/opt/img1-lg.webp', focus: 'center 18%', label: 'Sân khấu Year End Party — Đầm dạ hội ánh bạc' },
+    { src: 'public/imgs/opt/img3-sm.webp', fullSrc: 'public/imgs/opt/img3-lg.webp', focus: 'center 25%', label: 'Khoảnh khắc dẫn chương trình Year End Party' },
+    { src: 'public/imgs/opt/img2-sm.webp', fullSrc: 'public/imgs/opt/img2-lg.webp', focus: 'center 22%', label: 'Chân dung dạ hội đầm đỏ sang trọng' },
+    { src: 'public/imgs/opt/img4-sm.webp', fullSrc: 'public/imgs/opt/img4-lg.webp', focus: 'center 20%', label: 'Chuẩn bị kịch bản tại bàn tiệc sự kiện' },
+    { src: 'public/imgs/opt/img7-sm.webp', fullSrc: 'public/imgs/opt/img7-lg.webp', focus: 'center 35%', label: 'Giao lưu cùng sinh viên tại Tọa đàm AI' },
+    { src: 'public/imgs/opt/img5-sm.webp', fullSrc: 'public/imgs/opt/img5-lg.webp', focus: 'center 22%', label: 'Điều phối phần chia sẻ cùng diễn giả khách mời' },
+    { src: 'public/imgs/opt/img8-sm.webp', fullSrc: 'public/imgs/opt/img8-lg.webp', focus: 'center 38%', label: 'Lễ Bế giảng & Trao bằng tốt nghiệp 2026 — Học viện Phụ nữ Việt Nam' },
+    { src: 'public/imgs/opt/img6-sm.webp', fullSrc: 'public/imgs/opt/img6-lg.webp', focus: 'center 20%', label: 'Chân dung MC cùng thẻ dẫn WISE' },
   ],
 
   services: [
