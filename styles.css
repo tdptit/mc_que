@@ -180,23 +180,6 @@ a {
   font-size: 0.83rem;
 }
 
-.btn-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  font-size: 0.92rem;
-  font-weight: 600;
-  color: var(--brand);
-  border-bottom: 1.5px solid var(--brand);
-  padding-bottom: 3px;
-  transition: opacity 0.2s, gap 0.2s;
-}
-
-.btn-link:hover {
-  opacity: 0.78;
-  gap: 10px;
-}
-
 /* ==================== NAVBAR ==================== */
 .navbar {
   position: fixed;
@@ -396,29 +379,6 @@ a {
   margin-top: 6px;
 }
 
-.hero-stats {
-  width: 100%;
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
-  padding-top: 26px;
-  margin-top: 10px;
-  border-top: 1px solid var(--line);
-}
-
-.hero-stat strong {
-  display: block;
-  font-size: 1.25rem;
-  font-weight: 700;
-  color: var(--ink);
-  letter-spacing: -0.02em;
-}
-
-.hero-stat span {
-  font-size: 0.78rem;
-  color: var(--ink-muted);
-}
-
 /* Arched Editorial Portrait Frame */
 .hero-visual {
   display: flex;
@@ -541,150 +501,6 @@ a {
 
 @keyframes tickerScroll {
   to { transform: translateX(-50%); }
-}
-
-/* ==================== BENTO ABOUT ==================== */
-.bento-grid {
-  display: grid;
-  grid-template-columns: repeat(12, minmax(0, 1fr));
-  gap: 18px;
-}
-
-.bento-card {
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: var(--radius-lg);
-  padding: 28px;
-  box-shadow: var(--shadow-soft);
-  transition: transform 0.25s ease, border-color 0.25s ease;
-}
-
-.bento-card:hover {
-  transform: translateY(-3px);
-  border-color: var(--line-strong);
-}
-
-.bento-story {
-  grid-column: span 8;
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-}
-
-.bento-story.has-portrait {
-  grid-column: span 5;
-}
-
-.bento-story h3 {
-  font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: clamp(1.55rem, 2.5vw, 2.05rem);
-  font-weight: 600;
-  line-height: 1.24;
-  color: var(--ink);
-}
-
-.bento-story p {
-  color: var(--ink-soft);
-  font-size: 0.94rem;
-}
-
-.bento-photo {
-  grid-column: span 3;
-  padding: 0;
-  overflow: hidden;
-  position: relative;
-  min-height: 310px;
-  cursor: pointer;
-}
-
-.bento-photo img {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 0.45s ease;
-}
-
-.bento-photo:hover img {
-  transform: scale(1.04);
-}
-
-.bento-photo figcaption {
-  position: absolute;
-  inset: auto 0 0;
-  padding: 36px 16px 14px;
-  background: linear-gradient(180deg, transparent 0%, rgba(15, 25, 23, 0.86) 100%);
-  color: #ffffff;
-  font-size: 0.78rem;
-  font-weight: 500;
-  line-height: 1.4;
-}
-
-.bento-dark {
-  grid-column: span 4;
-  background: var(--brand);
-  color: #ffffff;
-  border-color: transparent;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 18px;
-}
-
-.bento-dark .kicker {
-  color: #eab39a;
-  margin-bottom: 6px;
-}
-
-.bento-dark h4 {
-  font-size: 1.18rem;
-  font-weight: 700;
-  line-height: 1.35;
-}
-
-.style-list {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-.style-item {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 10px 14px;
-  border-radius: 12px;
-  background: rgba(255, 255, 255, 0.09);
-  font-size: 0.86rem;
-  font-weight: 500;
-}
-
-.bento-strength {
-  grid-column: span 3;
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-.strength-num {
-  font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: 1.8rem;
-  font-weight: 700;
-  color: var(--accent);
-  line-height: 1;
-}
-
-.bento-strength h4 {
-  font-size: 0.98rem;
-  font-weight: 700;
-  color: var(--ink);
-}
-
-.bento-strength p {
-  font-size: 0.85rem;
-  color: var(--ink-soft);
-  line-height: 1.6;
 }
 
 /* ==================== FILTER TABS ==================== */
@@ -1044,62 +860,6 @@ a {
   transform: translateY(0);
 }
 
-/* ==================== SERVICES (EDITORIAL NUMBERED LIST) ==================== */
-.services-list {
-  border-top: 1px solid var(--line-strong);
-}
-
-.service-row {
-  display: grid;
-  grid-template-columns: 72px minmax(0, 0.9fr) minmax(0, 1.3fr) 44px;
-  gap: 24px;
-  align-items: center;
-  padding: 28px 10px;
-  border-bottom: 1px solid var(--line);
-  transition: background-color 0.2s ease, padding-left 0.25s ease;
-}
-
-.service-row:hover {
-  background: var(--surface);
-  padding-left: 20px;
-}
-
-.service-num {
-  font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: 2rem;
-  font-weight: 700;
-  color: var(--accent);
-}
-
-.service-row h3 {
-  font-size: 1.18rem;
-  font-weight: 700;
-  color: var(--ink);
-}
-
-.service-row p {
-  font-size: 0.92rem;
-  color: var(--ink-soft);
-}
-
-.service-arrow {
-  width: 38px;
-  height: 38px;
-  border-radius: 50%;
-  border: 1px solid var(--line-strong);
-  display: grid;
-  place-items: center;
-  color: var(--brand);
-  transition: background-color 0.2s, color 0.2s, transform 0.2s;
-}
-
-.service-row:hover .service-arrow {
-  background: var(--brand);
-  border-color: var(--brand);
-  color: #ffffff;
-  transform: translateX(4px);
-}
-
 /* ==================== CONTACT (FULL-WIDTH DEEP EMERALD) ==================== */
 .contact-section {
   background: var(--brand);
@@ -1428,33 +1188,9 @@ dialog.lightbox::backdrop {
     order: initial;
   }
 
-  .bento-story,
-  .bento-story.has-portrait {
-    grid-column: span 12;
-  }
-
-  .bento-photo,
-  .bento-dark,
-  .bento-strength {
-    grid-column: span 6;
-  }
-
   .floating-note {
     left: auto;
     right: 8px;
-  }
-
-  .service-row {
-    grid-template-columns: 52px 1fr;
-    gap: 10px 16px;
-  }
-
-  .service-row p {
-    grid-column: 2;
-  }
-
-  .service-arrow {
-    display: none;
   }
 }
 
@@ -1477,15 +1213,8 @@ dialog.lightbox::backdrop {
     margin-bottom: 28px;
   }
 
-  .bento-photo,
-  .bento-dark,
   .contact-links-grid {
     grid-template-columns: 1fr;
-    grid-column: span 12;
-  }
-
-  .service-row:hover {
-    padding-left: 10px;
   }
 }
 
@@ -1538,28 +1267,6 @@ dialog.lightbox::backdrop {
     width: 100%;
   }
 
-  .hero-stats {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 10px;
-  }
-
-  .hero-stat strong {
-    font-size: 1.05rem;
-  }
-
-  .bento-card {
-    padding: 20px;
-  }
-
-  .bento-photo {
-    padding: 0;
-    min-height: 280px;
-  }
-
-  .bento-strength {
-    grid-column: span 12;
-  }
-
   .case-row {
     padding: 18px;
     gap: 20px;
@@ -1576,20 +1283,6 @@ dialog.lightbox::backdrop {
   .case-gallery[data-count="3"] {
     grid-template-rows: 175px 145px;
     gap: 8px;
-  }
-
-  .service-row {
-    grid-template-columns: 38px 1fr;
-    padding: 20px 4px;
-    gap: 8px 12px;
-  }
-
-  .service-row:hover {
-    padding-left: 4px;
-  }
-
-  .service-num {
-    font-size: 1.5rem;
   }
 
   .contact-row {

@@ -66,13 +66,6 @@
   $('footer-name').textContent = DATA.profile.name;
   $('footer-year').textContent = ` · © ${new Date().getFullYear()} — Portfolio Người Dẫn Chương Trình`;
 
-  const heroStats = $('hero-stats');
-  DATA.highlights.slice(0, 3).forEach((h) => {
-    const div = el('div', 'hero-stat');
-    div.innerHTML = `<strong>${h.value}</strong><span>${h.label}</span>`;
-    heroStats.append(div);
-  });
-
   const portrait = $('hero-portrait');
   if (DATA.profile.portraitUrl) {
     const img = new Image();
@@ -175,50 +168,6 @@
     if (!lightbox.open) return;
     if (e.key === 'ArrowLeft') $('lb-prev').click();
     if (e.key === 'ArrowRight') $('lb-next').click();
-  });
-
-  // ==================== BENTO ABOUT ====================
-  const aboutBento = $('about-bento');
-  const hasAboutPortrait = Boolean(DATA.about.portrait && DATA.about.portrait.src);
-
-  const storyCard = el('article', `bento-card bento-story ${hasAboutPortrait ? 'has-portrait' : ''} reveal`);
-  storyCard.innerHTML = `
-    <h3>${DATA.about.heading}</h3>
-    ${DATA.about.paragraphs.map((p) => `<p>${p}</p>`).join('')}
-  `;
-  aboutBento.append(storyCard);
-
-  if (hasAboutPortrait) {
-    const photoCard = el('figure', 'bento-card bento-photo reveal');
-    const focusStyle = DATA.about.portrait.focus ? `style="object-position:${DATA.about.portrait.focus}"` : '';
-    photoCard.innerHTML = `
-      <img src="${DATA.about.portrait.src}" alt="${DATA.about.portrait.caption || DATA.profile.name}" loading="lazy" decoding="async" ${focusStyle} />
-      <figcaption>${DATA.about.portrait.caption || ''}</figcaption>
-    `;
-    photoCard.onclick = () => openLightbox('Tác phong sân khấu', [DATA.about.portrait], 0);
-    aboutBento.append(photoCard);
-  }
-
-  const darkCard = el('aside', 'bento-card bento-dark reveal');
-  darkCard.innerHTML = `
-    <div>
-      <div class="kicker">Phong cách dẫn</div>
-      <h4>Biến hóa linh hoạt theo từng không gian sự kiện</h4>
-    </div>
-    <div class="style-list">
-      ${DATA.about.styles.map((s) => `<div class="style-item">${ICONS.check}<span>${s}</span></div>`).join('')}
-    </div>
-  `;
-  aboutBento.append(darkCard);
-
-  DATA.about.strengths.forEach((st, idx) => {
-    const card = el('article', 'bento-card bento-strength reveal');
-    card.innerHTML = `
-      <div class="strength-num">0${idx + 1}</div>
-      <h4>${st.title}</h4>
-      <p>${st.desc}</p>
-    `;
-    aboutBento.append(card);
   });
 
   // ==================== UNIFIED EVENTS (INFO + VIDEO + PHOTOS) ====================
@@ -405,27 +354,22 @@
   });
   renderEvents('Tất cả');
 
-  // ==================== SERVICES ====================
-  const servicesList = $('services-list');
-  DATA.services.forEach((srv, idx) => {
-    const row = el('a', 'service-row reveal');
-    row.href = '#contact';
-    row.innerHTML = `
-      <div class="service-num">0${idx + 1}</div>
-      <h3>${srv.title}</h3>
-      <p>${srv.desc}</p>
-      <div class="service-arrow">${ICONS.arrow}</div>
-    `;
-    servicesList.append(row);
-  });
-
   // ==================== CONTACT ====================
   const contactLinks = $('contact-links');
   const c = DATA.contact;
+
+  function openZaloQr() {
+    openLightbox(
+      'Danh thiếp Zalo — Nguyễn Nguyệt Quế',
+      [{ src: c.zaloQr, fullSrc: c.zaloQr, label: 'Quét mã QR Zalo để kết nối trực tiếp với MC Nguyệt Quế' }],
+      0
+    );
+  }
+
   [
-    { icon: 'phone', label: 'Điện thoại', value: c.phone, href: c.phoneHref, copy: true, copyLabel: 'số điện thoại' },
-    { icon: 'mail', label: 'Email', value: c.email, href: `mailto:${c.email}`, copy: true, copyLabel: 'email' },
-    { icon: 'zalo', label: 'Zalo', value: c.zaloLabel, href: c.zaloUrl },
+    { icon: 'phone', label: 'Điện thoại', value: c.phone, copyValue: c.phoneRaw || c.phone, href: c.phoneHref, copy: true, copyLabel: 'số điện thoại' },
+    { icon: 'mail', label: 'Email', value: c.email, copyValue: c.email, href: `mailto:${c.email}`, copy: true, copyLabel: 'email' },
+    { icon: 'zalo', label: 'Zalo', value: c.zaloLabel, href: c.zaloUrl, qr: Boolean(c.zaloQr) },
     { icon: 'facebook', label: 'Facebook', value: c.facebookLabel, href: c.facebookUrl },
   ].forEach((item) => {
     if (item.copy) {
@@ -435,7 +379,16 @@
         <a href="${item.href}" class="contact-meta"><span>${item.label}</span><strong>${item.value}</strong></a>
         <button type="button" class="copy-pill">Chép</button>
       `;
-      div.querySelector('.copy-pill').onclick = () => copyText(item.value, item.copyLabel);
+      div.querySelector('.copy-pill').onclick = () => copyText(item.copyValue, item.copyLabel);
+      contactLinks.append(div);
+    } else if (item.qr) {
+      const div = el('div', 'contact-row');
+      div.innerHTML = `
+        <a href="${item.href}" target="_blank" rel="noopener noreferrer" class="contact-ico" aria-label="${item.label}">${ICONS[item.icon]}</a>
+        <a href="${item.href}" target="_blank" rel="noopener noreferrer" class="contact-meta"><span>${item.label}</span><strong>${item.value}</strong></a>
+        <button type="button" class="copy-pill">Mã QR</button>
+      `;
+      div.querySelector('.copy-pill').onclick = openZaloQr;
       contactLinks.append(div);
     } else {
       const a = el('a', 'contact-row');
