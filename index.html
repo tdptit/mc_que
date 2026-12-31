@@ -4,28 +4,28 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>MC Quế — Portfolio Người Dẫn Chương Trình</title>
-  <meta name="description" content="Hồ sơ giới thiệu cá nhân (Portfolio) của người dẫn chương trình: sự kiện đã dẫn, video dẫn, mẫu giọng đọc và liên hệ đặt lịch." />
+  <title>MC Nguyệt Quế — Portfolio Người Dẫn Chương Trình</title>
+  <meta name="description" content="Hồ sơ giới thiệu cá nhân (Portfolio) của MC Nguyệt Quế: sự kiện Year End Party, tọa đàm, lễ bế giảng, video dẫn thực tế tại sân khấu và liên hệ đặt lịch." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=20261231-5" />
 </head>
 
 <body>
   <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
   <!-- ==================== NAVBAR ==================== -->
   <header class="navbar" id="navbar">
     <div class="nav-inner">
       <a href="#top" class="nav-brand">
         <span class="nav-mark" id="nav-mark">Q</span>
-        <span class="nav-name" id="nav-name">MC QUẾ</span>
+        <span class="nav-name" id="nav-name">MC NGUYỆT QUẾ</span>
       </a>
 
       <nav class="nav-links" aria-label="Điều hướng chính">
         <a href="#about">Giới thiệu</a>
-        <a href="#events">Chương trình</a>
-        <a href="#media">Video &amp; Voice</a>
+        <a href="#events">Chương trình &amp; Video</a>
         <a href="#services">Lĩnh vực</a>
       </nav>
 
@@ -43,8 +43,7 @@
 
     <nav class="mobile-menu" id="mobile-menu" aria-label="Menu di động">
       <a href="#about">Giới thiệu</a>
-      <a href="#events">Chương trình</a>
-      <a href="#media">Video &amp; Voice</a>
+      <a href="#events">Chương trình &amp; Video</a>
       <a href="#services">Lĩnh vực</a>
       <a href="#contact">Liên hệ đặt lịch</a>
     </nav>
@@ -60,16 +59,21 @@
         </div>
 
         <h1 class="hero-title">
-          <span id="hero-name">MC QUẾ</span>
+          <span id="hero-name">MC NGUYỆT QUẾ</span>
           <span class="serif-accent" id="hero-tagline"></span>
         </h1>
 
         <p class="hero-intro" id="hero-intro"></p>
 
         <div class="hero-actions">
-          <a href="#events" class="btn btn-primary">Xem chương trình đã dẫn</a>
-          <a href="#media" class="btn-link">
-            Nghe giọng &amp; xem video
+          <a href="#events" class="btn btn-primary">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <polygon points="6 3 20 12 6 21 6 3"></polygon>
+            </svg>
+            Xem chương trình &amp; video
+          </a>
+          <a href="#services" class="btn-link">
+            Thể loại nhận dẫn
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <line x1="5" y1="12" x2="19" y2="12"></line>
               <polyline points="12 5 19 12 12 19"></polyline>
@@ -106,7 +110,7 @@
   </div>
 
   <main>
-    <!-- ==================== ABOUT (BENTO GRID) ==================== -->
+    <!-- ==================== 01 · ABOUT (BENTO GRID) ==================== -->
     <section class="section" id="about">
       <div class="container">
         <div class="section-header reveal">
@@ -114,26 +118,20 @@
             <div class="kicker">01 · Hồ sơ cá nhân</div>
             <h2 class="section-title">Về tôi &amp; <em>phong cách dẫn</em></h2>
           </div>
-          <p class="section-sub">
-            Chân thành trong cách kết nối, chỉnh chu trong từng kịch bản và luôn sẵn sàng lắng nghe để đồng hành cùng sự kiện của bạn.
-          </p>
         </div>
 
         <div class="bento-grid" id="about-bento"></div>
       </div>
     </section>
 
-    <!-- ==================== EVENTS (ALTERNATING CASE STUDIES) ==================== -->
+    <!-- ==================== 02 · UNIFIED EVENTS & STAGE VIDEOS ==================== -->
     <section class="section section-alt" id="events">
       <div class="container">
         <div class="section-header reveal">
           <div>
             <div class="kicker">02 · Hành trình thực tế</div>
-            <h2 class="section-title">Chương trình <em>đã dẫn</em></h2>
+            <h2 class="section-title">Chương trình &amp; <em>video sân khấu</em></h2>
           </div>
-          <p class="section-sub">
-            Nhấn vào từng bức ảnh để xem kích thước lớn trong trình xem ảnh.
-          </p>
         </div>
 
         <div class="filters reveal" id="event-filters" role="tablist" aria-label="Lọc loại sự kiện"></div>
@@ -141,58 +139,26 @@
       </div>
     </section>
 
-    <!-- ==================== VIDEO & VOICE (SPLIT STUDIO) ==================== -->
-    <section class="section" id="media">
+    <!-- ==================== 03 · SERVICES (NUMBERED EDITORIAL LIST) ==================== -->
+    <section class="section" id="services">
       <div class="container">
         <div class="section-header reveal">
           <div>
-            <div class="kicker">03 · Showreel &amp; Audio</div>
-            <h2 class="section-title">Video &amp; <em>giọng nói</em></h2>
-          </div>
-          <p class="section-sub">
-            Một vài đoạn ghi hình ngắn và mẫu giọng đọc giúp quý đối tác nhanh chóng hình dung thần thái khi lên sân khấu.
-          </p>
-        </div>
-
-        <div class="media-split">
-          <div class="video-stack" id="video-stack"></div>
-
-          <aside class="voice-panel reveal">
-            <div class="kicker">Voice Demo</div>
-            <h3>Mẫu giọng đọc</h3>
-            <p class="voice-panel-sub">Nghe thử chất giọng theo từng sắc thái chương trình khác nhau.</p>
-            <div class="voice-list" id="voice-list"></div>
-          </aside>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== SERVICES (NUMBERED EDITORIAL LIST) ==================== -->
-    <section class="section section-alt" id="services">
-      <div class="container">
-        <div class="section-header reveal">
-          <div>
-            <div class="kicker">04 · Hợp tác</div>
+            <div class="kicker">03 · Hợp tác</div>
             <h2 class="section-title">Thể loại <em>nhận dẫn</em></h2>
           </div>
-          <p class="section-sub">
-            Sẵn sàng đồng hành cùng các cửa hàng, câu lạc bộ, doanh nghiệp trẻ với mức chi phí hợp lý.
-          </p>
         </div>
 
         <div class="services-list" id="services-list"></div>
       </div>
     </section>
 
-    <!-- ==================== CONTACT (FULL-WIDTH DEEP EMERALD) ==================== -->
+    <!-- ==================== 04 · CONTACT (FULL-WIDTH DEEP EMERALD) ==================== -->
     <section class="contact-section" id="contact">
       <div class="container">
         <div class="contact-copy contact-centered reveal">
-          <div class="kicker">05 · Kết nối</div>
+          <div class="kicker">04 · Kết nối</div>
           <h2>Cùng tạo nên một <em>chương trình</em> thật đáng nhớ</h2>
-          <p>
-            Hãy nhắn trực tiếp qua Zalo, Facebook, Email hoặc gọi điện để trao đổi về kịch bản và lịch dẫn.
-          </p>
         </div>
         <div class="contact-links contact-links-grid reveal" id="contact-links"></div>
       </div>
@@ -202,7 +168,7 @@
   <!-- ==================== FOOTER ==================== -->
   <footer class="footer">
     <div class="container footer-inner">
-      <div><strong id="footer-name">MC QUẾ</strong><span id="footer-year"></span></div>
+      <div><strong id="footer-name">MC NGUYỆT QUẾ</strong><span id="footer-year"></span></div>
       <a href="#top" class="top-link">Lên đầu trang ↑</a>
     </div>
   </footer>
@@ -212,9 +178,10 @@
     <div class="lb-inner">
       <div class="lb-head">
         <div class="lb-title" id="lb-title"></div>
-        <button type="button" class="btn btn-sm" id="lb-close">Đóng</button>
+        <button type="button" class="btn btn-sm" id="lb-close">Đóng ✕</button>
       </div>
       <div class="lb-stage" id="lb-stage"></div>
+      <div class="lb-caption" id="lb-caption"></div>
       <div class="lb-thumbs" id="lb-thumbs"></div>
       <div class="lb-controls">
         <button type="button" class="btn btn-sm" id="lb-prev">← Trước</button>
@@ -226,8 +193,8 @@
   <!-- ==================== TOAST ==================== -->
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="data.js"></script>
-  <script src="script.js"></script>
+  <script src="data.js?v=20261231-5"></script>
+  <script src="script.js?v=20261231-5"></script>
 </body>
 
 </html>

@@ -2,219 +2,258 @@
  * ============================================================
  * TẬP TIN DỮ LIỆU TRUNG TÂM — CHỈ CẦN CHỈNH SỬA TẠI ĐÂY
  * ============================================================
- * Bạn chỉ cần mở file này, thay tên, lời giới thiệu, link ảnh,
- * mã YouTube, file giọng đọc (.mp3/.wav) và số điện thoại/Zalo.
- * Lưu lại rồi mở file index.html là xong — không cần cài đặt gì!
+ * Toàn bộ 8 ảnh (public/imgs) và 4 video (public/vds) đã được
+ * gộp trực tiếp vào từng chương trình tương ứng — không lặp lại.
  */
 
 window.MC_DATA = {
   profile: {
-    brandShort: 'MC',
-    name: 'MC QUẾ',
-    fullName: 'MC Quế — Người Dẫn Chương Trình',
+    brandShort: 'Q',
+    name: 'MC NGUYỆT QUẾ',
+    fullName: 'MC Nguyệt Quế — Portfolio Người Dẫn Chương Trình',
     tagline: 'Chân thành · Năng lượng · Chỉnh chu',
     availability: 'Sẵn sàng nhận lịch dẫn chương trình',
     location: 'Hà Nội & các tỉnh lân cận',
     intro:
-      'Xin chào quý đối tác và anh/chị tổ chức sự kiện! Là một người dẫn chương trình trẻ đầy nhiệt huyết, tôi luôn đặt sự chỉnh chu trong từng kịch bản, tinh thần học hỏi và năng lượng tích cực lên hàng đầu để mang đến những khoảnh khắc kết nối tự nhiên và đáng nhớ nhất cho mỗi chương trình.',
-    // 3 ảnh nền mờ ở đầu trang (Hero). Để trống "" sẽ tự hiện nền sân khấu ánh vàng sang trọng.
-    heroBackgrounds: ['', '', ''],
-    // Ảnh chân dung chính. Điền link ảnh (hoặc 'images/chan-dung.jpg').
-    portraitUrl: '',
-    portraitCaption: 'Ảnh chân dung sân khấu / studio',
+      'Xin chào quý đối tác và anh/chị tổ chức sự kiện! Tôi là Nguyệt Quế — người dẫn chương trình trẻ đầy nhiệt huyết. Từ các buổi lễ trang trọng tại học viện, tọa đàm sinh viên đến đêm tiệc Year End Party doanh nghiệp sôi động, tôi luôn đặt sự chỉnh chu trong từng lời dẫn và năng lượng kết nối tích cực lên hàng đầu.',
+    portraitUrl: 'public/imgs/img1.jpg',
+    portraitFocus: 'center 18%',
+    portraitCaption: 'MC Nguyệt Quế trên sân khấu Year End Party',
   },
 
   highlights: [
     {
-      value: '3+',
-      label: 'Chương trình đã dẫn',
-      note: 'Tích lũy thực tế qua từng sân khấu',
+      value: 'Đa sắc thái',
+      label: 'Gala · Tọa đàm · Chính luận',
+      note: 'Linh hoạt từ lễ trang trọng đến tiệc hoạt náo',
     },
     {
       value: '100%',
       label: 'Tận tâm chuẩn bị',
-      note: 'Nghiên cứu kỹ kịch bản & duyệt trước cùng ekip',
+      note: 'Nghiên cứu kỹ kịch bản & phối hợp sát cùng ekip',
     },
     {
-      value: 'Linh hoạt',
-      label: 'Đa dạng phong cách',
-      note: 'Trang trọng, trẻ trung hoặc giao lưu hoạt náo',
-    },
-    {
-      value: 'Nhanh chóng',
-      label: 'Phản hồi & hỗ trợ',
-      note: 'Sẵn sàng trao đổi chi tiết qua Zalo / Điện thoại',
+      value: 'Hà Nội',
+      label: 'Nhận lịch linh hoạt',
+      note: 'Sẵn sàng di chuyển các tỉnh lân cận theo lịch sự kiện',
     },
   ],
 
   about: {
-    heading: 'Mỗi sân khấu là một cơ hội để kết nối và hoàn thiện hơn mỗi ngày',
+    heading: 'Mỗi sân khấu là một cơ hội để kết nối cảm xúc và chỉn chu hơn mỗi ngày',
     paragraphs: [
-      'Bắt đầu hành trình cầm mic từ niềm yêu thích được lắng nghe, kể chuyện và kết nối mọi người. Dù mới đi những bước đầu tiên với một số chương trình thực tế, tôi luôn coi trọng sự chuyên nghiệp từ những điều nhỏ nhất: đúng giờ, nắm vững timeline, phát âm rõ ràng và phối hợp ăn ý với bộ phận kỹ thuật – tổ chức.',
-      'Thế mạnh của tôi là sự nhiệt tình, khả năng tiếp thu nhanh góp ý từ đạo diễn/BTC và phong thái dẫn tự nhiên, gần gũi. Tôi luôn sẵn sàng đồng hành cùng các câu lạc bộ, cửa hàng, doanh nghiệp trẻ và các sự kiện cộng đồng với mức chi phí hợp lý.',
+      'Bắt đầu hành trình cầm mic từ những hội nghị, lễ bế giảng và tọa đàm tại giảng đường đại học cho đến các đêm tiệc tổng kết doanh nghiệp, tôi luôn trân trọng từng phút giây đứng trên sân khấu và coi sự chuyên nghiệp từ những điều nhỏ nhất là kim chỉ nam: đúng giờ, nắm chắc timeline, đài từ rõ ràng và phối hợp ăn ý cùng ekip.',
+      'Thế mạnh của tôi là khả năng biến hóa phong thái phù hợp với tính chất chương trình: đĩnh đạc, chuẩn mực trong các buổi lễ – hội nghị chính luận; gần gũi, ham học hỏi khi điều phối workshop; và rạng rỡ, giàu năng lượng trong các đêm tiệc Gala, Year End Party.',
     ],
+    portrait: {
+      src: 'public/imgs/img2.jpg',
+      focus: 'center 20%',
+      caption: 'Phong thái tự tin, chỉn chu trong từng chương trình',
+    },
     styles: [
-      'Năng lượng & Trẻ trung',
-      'Nhẹ nhàng & Gần gũi',
-      'Chỉnh chu & Trang trọng',
+      'Sang trọng & Rạng rỡ (Gala / Tiệc)',
+      'Đĩnh đạc & Chuẩn mực (Lễ / Hội nghị)',
+      'Tự nhiên & Gắn kết (Tọa đàm / Minigame)',
     ],
     strengths: [
       {
-        title: 'Biên tập & chuẩn bị lời dẫn',
-        desc: 'Tự soạn hoặc tinh chỉnh kịch bản MC theo đúng tinh thần, thông điệp của từng sự kiện.',
+        title: 'Biên tập & nắm chắc kịch bản',
+        desc: 'Chủ động soạn và tinh chỉnh lời dẫn, cue card rõ ràng theo đúng thông điệp của ban tổ chức.',
       },
       {
-        title: 'Phát âm rõ ràng, truyền cảm',
-        desc: 'Chú trọng nhịp điệu, nhấn nhá và ngữ điệu linh hoạt phù hợp với đối tượng khán giả.',
+        title: 'Đài từ sáng, giàu cảm xúc',
+        desc: 'Phát âm tròn vành rõ chữ, điều tiết nhịp điệu linh hoạt giữa phần nghi thức và phần hội.',
+      },
+      {
+        title: 'Khuấy động & tương tác khán giả',
+        desc: 'Tự tin dẫn dắt bốc thăm trúng thưởng (Lucky Draw), hỏi đáp Q&A và kết nối khách mời tự nhiên.',
       },
       {
         title: 'Phối hợp nhịp nhàng cùng ekip',
-        desc: 'Bám sát cue sân khấu, tương tác tốt với âm thanh – ánh sáng và khách mời.',
-      },
-      {
-        title: 'Linh hoạt xử lý tình huống',
-        desc: 'Giữ tâm lý bình tĩnh, ứng biến tự nhiên để mạch chương trình luôn liền mạch.',
+        desc: 'Bám sát kịch bản kỹ thuật âm thanh – ánh sáng, bình tĩnh ứng biến để mạch sự kiện liền mạch.',
       },
     ],
   },
 
-  eventCategories: ['Tất cả', 'Khai trương', 'Sự kiện trường học', 'Tiệc & Giao lưu'],
+  eventCategories: [
+    'Tất cả',
+    'Tiệc doanh nghiệp (YEP)',
+    'Tọa đàm & Workshop',
+    'Nghi lễ & Chính luận',
+  ],
 
   events: [
     {
-      id: 'khai-truong-mau',
-      category: 'Khai trương',
-      title: 'Lễ Khai Trương Cửa Hàng / Không Gian Trải Nghiệm',
-      date: 'Tháng 11, 2026',
+      id: 'yep-hoang-chau',
+      category: 'Tiệc doanh nghiệp (YEP)',
+      title: 'Year End Party — Công ty Cổ phần Ẩm thực Hoàng Châu',
+      date: 'Cuối năm 2025 – 2026',
       role: 'MC dẫn chính',
-      organizer: 'Tên đơn vị / thương hiệu',
+      organizer: 'Công ty CP Ẩm thực Hoàng Châu · Bảo Sơn Event',
       description:
-        'Dẫn dắt phần đón khách, giới thiệu không gian, nghi thức cắt băng khai trương và hoạt động giao lưu – bốc thăm may mắn cùng khách mời.',
-      highlights: ['Đón khách & khuấy động đầu giờ', 'Nghi thức cắt băng', 'Minigame tương tác'],
+        'Dẫn dắt trọn vẹn đêm tiệc tổng kết cuối năm: từ phần chào đầu giàu năng lượng, giới thiệu đại biểu, vinh danh tập thể đến nghi thức nâng ly khai tiệc ấm cúng và rực rỡ.',
+      highlights: ['Chào đầu & Khai mạc', 'Vinh danh cuối năm', 'Nghi thức nâng ly khai tiệc'],
+      videos: [
+        {
+          title: 'Chào đầu & Khai mạc',
+          duration: '02:16',
+          aspect: '16:9',
+          src: 'public/vds/2aOboRNAToojA6B8WkEjpzBWTkRNvEEoF9TfCo7s.mp4',
+          youtubeId: '',
+        },
+        {
+          title: 'Nghi thức nâng ly khai tiệc',
+          duration: '01:15',
+          aspect: '16:9',
+          src: 'public/vds/2aOboRNAUL3k3lfCf69lEZCfze6lPf9GkGtn3Y5g.mp4',
+          youtubeId: '',
+        },
+      ],
       photos: [
-        { src: '', label: 'Ảnh toàn cảnh sân khấu' },
-        { src: '', label: 'Khoảnh khắc cầm mic dẫn' },
-        { src: '', label: 'Chụp lưu niệm cùng BTC' },
+        {
+          src: 'public/imgs/img3.jpg',
+          focus: 'center 25%',
+          label: 'Dẫn dắt trên sân khấu chính Year End Party',
+        },
+        {
+          src: 'public/imgs/img1.jpg',
+          focus: 'center 18%',
+          label: 'Rạng rỡ kết nối cùng khách mời doanh nghiệp',
+        },
       ],
     },
     {
-      id: 'workshop-mau',
-      category: 'Sự kiện trường học',
-      title: 'Chương Trình Workshop / Tọa Đàm Giao Lưu',
-      date: 'Tháng 10, 2026',
-      role: 'MC kết nối & điều phối',
-      organizer: 'Tên CLB / Trường học',
+      id: 'yep-vina-food',
+      category: 'Tiệc doanh nghiệp (YEP)',
+      title: 'Year End Party — Công ty Cổ phần Công nghệ Vina Food',
+      date: 'Cuối năm 2025 – 2026',
+      role: 'MC dẫn chính & Hoạt náo',
+      organizer: 'Công ty CP Công nghệ Vina Food · Bảo Sơn Event',
       description:
-        'Dẫn dắt mạch nội dung tọa đàm, giới thiệu diễn giả, điều phối phần hỏi đáp Q&A và giữ nhịp năng lượng xuyên suốt buổi chia sẻ.',
-      highlights: ['Giới thiệu diễn giả', 'Điều phối phần Q&A', 'Tổng kết thông điệp'],
+        'Đồng hành cùng đêm tiệc "Cùng nhau vươn tới những thành công", giữ lửa sân khấu và trực tiếp điều phối chương trình Bốc thăm trúng thưởng (Lucky Draw) kịch tính, sôi nổi.',
+      highlights: ['Khai tiệc tất niên', 'Hoạt náo Lucky Draw', 'Trao giải thưởng lớn'],
+      videos: [
+        {
+          title: 'Điều phối Bốc thăm trúng thưởng (Lucky Draw)',
+          duration: '02:01',
+          aspect: '16:9',
+          src: 'public/vds/2aOboRNB2rOh6mUVRIup943OWUyziOeYaIITIR4S.mp4',
+          youtubeId: '',
+        },
+      ],
       photos: [
-        { src: '', label: 'Phần mở đầu chương trình' },
-        { src: '', label: 'Giao lưu cùng diễn giả' },
-        { src: '', label: 'Khán giả & không khí hội trường' },
+        {
+          src: 'public/imgs/img4.jpg',
+          focus: 'center 20%',
+          label: 'Rà soát kịch bản trước giờ lên sân khấu',
+        },
+        {
+          src: 'public/imgs/img2.jpg',
+          focus: 'center 22%',
+          label: 'Phong thái dạ hội sang trọng tại sự kiện',
+        },
       ],
     },
     {
-      id: 'tiec-giao-luu-mau',
-      category: 'Tiệc & Giao lưu',
-      title: 'Đêm Tiệc Giao Lưu / Sinh Nhật & Họp Mặt',
-      date: 'Tháng 09, 2026',
-      role: 'MC hoạt náo & dẫn chương trình',
-      organizer: 'Nhóm / Gia đình / Doanh nghiệp',
+      id: 'workshop-ai',
+      category: 'Tọa đàm & Workshop',
+      title: 'Tọa đàm & Giao lưu Sinh viên: "AI và Cơ chế gây nghiện"',
+      date: 'Năm 2026',
+      role: 'MC kết nối & Điều phối tọa đàm',
+      organizer: 'Học viện Phụ nữ Việt Nam',
       description:
-        'Tạo bầu không khí ấm cúng, vui tươi; dẫn dắt phần khai tiệc, giới thiệu các tiết mục văn nghệ và tổ chức trò chơi gắn kết mọi người.',
-      highlights: ['Khai tiệc ấm cúng', 'Kết nối tiết mục', 'Trò chơi gắn kết'],
+        'Dẫn dắt mạch nội dung chuyên đề, trò chuyện trực tiếp cùng diễn giả khách mời và khuấy động phần giao lưu hỏi – đáp (Q&A) sôi nổi với đông đảo sinh viên tại hội trường.',
+      highlights: ['Đối thoại cùng diễn giả', 'Điều phối Q&A hội trường', 'Kết nối sinh viên'],
+      videos: [],
       photos: [
-        { src: '', label: 'Khoảnh khắc khai tiệc' },
-        { src: '', label: 'Tương tác cùng khách mời' },
-        { src: '', label: 'Ảnh kỷ niệm cuối chương trình' },
+        {
+          src: 'public/imgs/img7.jpg',
+          focus: 'center 35%',
+          label: 'Khuấy động phần đặt câu hỏi giao lưu cùng sinh viên',
+        },
+        {
+          src: 'public/imgs/img5.jpg',
+          focus: 'center 22%',
+          label: 'Trò chuyện và điều phối chia sẻ cùng diễn giả',
+        },
+        {
+          src: 'public/imgs/img6.jpg',
+          focus: 'center 20%',
+          label: 'Hình ảnh hậu trường chuẩn bị thẻ dẫn chương trình',
+        },
+      ],
+    },
+    {
+      id: 'le-be-giang-vwa',
+      category: 'Nghi lễ & Chính luận',
+      title: 'Lễ Bế giảng & Hội nghị Tổng kết Công tác Đoàn năm 2026',
+      date: 'Tháng 07, 2026',
+      role: 'MC chính luận & Nghi lễ',
+      organizer: 'Học viện Phụ nữ Việt Nam',
+      description:
+        'Đảm nhận vai trò dẫn đôi tại Lễ Bế giảng và trao bằng tốt nghiệp năm 2026 cùng các hội nghị tổng kết công tác Đoàn — yêu cầu đài từ chuẩn mực, trang trọng và cảm xúc.',
+      highlights: ['Dẫn đôi nghi lễ trang trọng', 'Hội nghị tổng kết Đoàn', 'Đài từ chính luận'],
+      videos: [
+        {
+          title: 'Dẫn chính luận Hội nghị Tổng kết Đoàn',
+          duration: '02:47',
+          aspect: '9:16',
+          src: 'public/vds/2aOboRNAUZei8rcpPS5yTaWHLbmlEcGdCcYEyi8W.mp4',
+          youtubeId: '',
+        },
+      ],
+      photos: [
+        {
+          src: 'public/imgs/img8.jpg',
+          focus: 'center 38%',
+          label: 'Sân khấu Lễ Bế giảng và Trao bằng tốt nghiệp năm 2026 — Học viện Phụ nữ Việt Nam',
+        },
       ],
     },
   ],
 
-  // Video YouTube: dán mã sau v= trên đường link YouTube vào `youtubeId`
-  // Ví dụ: https://www.youtube.com/watch?v=dQw4w9WgXcQ  ==>  youtubeId: 'dQw4w9WgXcQ'
-  videos: [
-    {
-      id: 'vid-1',
-      title: 'Đoạn mở đầu chương trình (Chào đầu năng lượng)',
-      eventType: 'Sự kiện',
-      duration: '01:30',
-      youtubeId: '',
-      description: 'Cập nhật video reel mở đầu chương trình hoặc clip tự quay tại sân khấu.',
-    },
-    {
-      id: 'vid-2',
-      title: 'Dẫn dắt giao lưu & kết nối khán giả',
-      eventType: 'Giao lưu / Minigame',
-      duration: '02:15',
-      youtubeId: '',
-      description: 'Khoảnh khắc tương tác tự nhiên với khách mời và điều phối trò chơi.',
-    },
-    {
-      id: 'vid-3',
-      title: 'Video giới thiệu bản thân (Self-Intro Reel)',
-      eventType: 'Giới thiệu',
-      duration: '01:00',
-      youtubeId: '',
-      description: 'Clip ngắn giúp đối tác nhanh chóng hình dung giọng nói, phong thái và ngoại hình.',
-    },
-  ],
-
-  // Mẫu giọng đọc: điền đường dẫn file .mp3 hoặc .wav (ví dụ: 'audio/demo1.mp3') vào `src`
-  voices: [
-    {
-      id: 'voice-1',
-      title: 'Mẫu giọng dẫn sự kiện (Trang trọng, rõ ràng)',
-      duration: '00:45',
-      mood: 'Trang trọng',
-      src: '',
-    },
-    {
-      id: 'voice-2',
-      title: 'Mẫu giọng đọc giới thiệu / TVC ngắn',
-      duration: '00:40',
-      mood: 'Truyền cảm',
-      src: '',
-    },
-    {
-      id: 'voice-3',
-      title: 'Mẫu giọng tươi vui, năng động',
-      duration: '00:35',
-      mood: 'Năng lượng',
-      src: '',
-    },
+  // Danh sách toàn bộ ảnh phục vụ Lightbox khi nhấn vào ảnh chân dung Hero
+  gallery: [
+    { src: 'public/imgs/img1.jpg', focus: 'center 18%', label: 'Sân khấu Year End Party — Đầm dạ hội ánh bạc' },
+    { src: 'public/imgs/img3.jpg', focus: 'center 25%', label: 'Khoảnh khắc dẫn chương trình Year End Party' },
+    { src: 'public/imgs/img2.jpg', focus: 'center 22%', label: 'Chân dung dạ hội đầm đỏ sang trọng' },
+    { src: 'public/imgs/img4.jpg', focus: 'center 20%', label: 'Chuẩn bị kịch bản tại bàn tiệc sự kiện' },
+    { src: 'public/imgs/img7.jpg', focus: 'center 35%', label: 'Giao lưu cùng sinh viên tại Tọa đàm AI' },
+    { src: 'public/imgs/img5.jpg', focus: 'center 22%', label: 'Điều phối phần chia sẻ cùng diễn giả khách mời' },
+    { src: 'public/imgs/img8.jpg', focus: 'center 38%', label: 'Lễ Bế giảng & Trao bằng tốt nghiệp 2026 — Học viện Phụ nữ Việt Nam' },
+    { src: 'public/imgs/img6.jpg', focus: 'center 20%', label: 'Chân dung MC cùng thẻ dẫn WISE' },
   ],
 
   services: [
     {
-      icon: 'sparkles',
-      title: 'Khai trương & Ra mắt',
-      desc: 'Cửa hàng, showroom, spa, quán café, sự kiện mở bán và giới thiệu sản phẩm.',
+      icon: 'party',
+      title: 'Year End Party & Gala Doanh nghiệp',
+      desc: 'Tiệc tổng kết cuối năm, tiệc tri ân, khai tiệc nâng ly và hoạt náo bốc thăm trúng thưởng (Lucky Draw).',
     },
     {
       icon: 'graduation',
-      title: 'Sự kiện Trường học & CLB',
-      desc: 'Workshop, tọa đàm, giao lưu tân sinh viên, lễ tổng kết và hoạt động cộng đồng.',
+      title: 'Tọa đàm, Workshop & Sự kiện Trường học',
+      desc: 'Điều phối talkshow cùng diễn giả, kết nối Q&A sinh viên, giao lưu câu lạc bộ và ngày hội định hướng.',
     },
     {
-      icon: 'party',
-      title: 'Tiệc & Hoạt náo',
-      desc: 'Sinh nhật, họp mặt, tiệc tri ân, tiệc tất niên (Year End Party) quy mô vừa & nhỏ.',
+      icon: 'sparkles',
+      title: 'Nghi lễ, Hội nghị & Khai trương',
+      desc: 'Lễ bế giảng, trao bằng, hội nghị tổng kết Đoàn – Hội, lễ khai trương cửa hàng & ra mắt thương hiệu.',
     },
     {
       icon: 'mic',
-      title: 'Dẫn nội dung & Voice',
-      desc: 'Quay video giới thiệu, MC bản tin ngắn, thu âm giọng đọc TVC / lời bình sự kiện.',
+      title: 'Dẫn nội dung & Thu âm lời dẫn',
+      desc: 'Quay video giới thiệu thương hiệu, bản tin ngắn sự kiện và thu âm giọng đọc truyền cảm theo kịch bản.',
     },
   ],
 
   contact: {
     phone: '0900 000 000',
     phoneHref: 'tel:0900000000',
-    email: 'ban.mc@example.com',
+    email: 'nguyetque.mc@gmail.com',
     zaloUrl: 'https://zalo.me/0900000000',
-    zaloLabel: 'zalo.me/0900000000',
+    zaloLabel: 'Nhắn Zalo trao đổi lịch dẫn',
     facebookUrl: 'https://facebook.com',
-    facebookLabel: 'facebook.com/ten-cua-ban',
+    facebookLabel: 'Facebook cá nhân MC Nguyệt Quế',
   },
 };
